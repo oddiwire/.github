@@ -1,6 +1,6 @@
 # OddiWire
 
-Self-serve API for the **ODDIN.GG esports odds feed** — live and prematch prices with the provider's
+Self-serve **esports odds API** — live and prematch prices with the provider's
 raw no-vig probability on every selection. REST and realtime SSE. League of Legends, CS2, Dota 2,
 Valorant, King of Glory, eFootball, eBasketball, eCricket, Rainbow Six and the CS2/Dota 2 duel boards.
 
@@ -21,4 +21,4 @@ Free tier: 100 REST calls per day, no card. Paid plans: $29/month (Basic) and $2
 realtime SSE and price-drop alerts).
 
 This organisation publishes client tooling and integrations for the API. OddiWire is an independent
-service and is not affiliated with ODDIN.GG.
+service and is not affiliated with any odds provider.
